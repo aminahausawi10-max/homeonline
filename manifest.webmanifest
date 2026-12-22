@@ -1,6 +1,6 @@
 {
-  "name": "HanoHome",
-  "short_name": "HanoHome",
+  "name": "KanoHome",
+  "short_name": "KanoHome",
   "description": "Official State Tenancy & Housing Regulatory Portal (KSHRA) — Verified Rentals, Registration & Citizen ID.",
   "start_url": "/index.php?pwa=1",
   "scope": "/",

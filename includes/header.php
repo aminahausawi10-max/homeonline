@@ -21,7 +21,7 @@ $isAdminPage = str_starts_with($_SERVER['SCRIPT_NAME'] ?? '', '/admin/');
   <meta name="theme-color" content="#065F46">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-  <meta name="apple-mobile-web-app-title" content="HanoHome">
+  <meta name="apple-mobile-web-app-title" content="KanoHome">
   <link rel="manifest" href="/manifest.webmanifest">
   <link rel="apple-touch-icon" href="/assets/images/icon-192.png">
   <link rel="icon" type="image/png" href="/assets/images/icon-192.png">
