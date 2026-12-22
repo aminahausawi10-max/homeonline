@@ -1,0 +1,6 @@
+database/*.sqlite*
+backups/
+uploads/
+.env
+.DS_Store
+Thumbs.db

@@ -1,0 +1,8 @@
+Options -Indexes
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteRule ^(app|database|backups|includes)/ - [F,L]
+</IfModule>
+<FilesMatch "\.(sqlite|sql|log)$">
+  Require all denied
+</FilesMatch>
