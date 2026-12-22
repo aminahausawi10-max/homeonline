@@ -17,7 +17,11 @@ foreach ($blockedPrefixes as $prefix) {
 
 $fullPath = __DIR__ . $uri;
 if ($uri !== '/' && is_file($fullPath)) {
-    return false; // Serve static file or PHP script normally
+    if (str_ends_with($uri, '.php')) {
+        require $fullPath;
+        return true;
+    }
+    return false; // Serve static file normally in php -S
 }
 
 if ($uri === '/') {

@@ -1,8 +1,10 @@
 {
   "builds": [
-    { "src": "*.php", "use": "vercel-php@0.7.2" },
-    { "src": "admin/*.php", "use": "vercel-php@0.7.2" },
-    { "src": "api/*.php", "use": "vercel-php@0.7.2" },
+    { "src": "router.php", "use": "vercel-php@0.7.2" },
     { "src": "assets/**", "use": "@vercel/static" }
+  ],
+  "routes": [
+    { "src": "/assets/(.*)", "dest": "/assets/$1" },
+    { "src": "/(.*)", "dest": "/router.php" }
   ]
 }
