@@ -1,0 +1,25 @@
+{
+  "name": "Kano Homes Online",
+  "short_name": "Kano Homes",
+  "description": "Official State Tenancy & Housing Regulatory Portal (KSHRA) — Verified Rentals, Registration & Citizen ID.",
+  "start_url": "/index.php?pwa=1",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#020617",
+  "theme_color": "#065F46",
+  "icons": [
+    {
+      "src": "/assets/images/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/assets/images/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
